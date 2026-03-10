@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background-image: URL(./img/contact.jpeg);
+    height:500px;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover; 
+}
+header {
+  width: 100%;
+  background-color:rgb(85, 124, 85);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  z-index:1000;
+  
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  padding:10px 25px;
+  font-size: 1.1rem;
+  /* text-align: center; */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: bisque;
+}
+
+/* Hamburger menu styles */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+div h2{
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    position: relative;
+    top: 10px;
+    color:rgb(72, 139, 72);
+}
+.para{
+    font-size: 18px;
+    text-align: center; 
+}
+.par{
+    font-size: 18px;
+    text-align: center;
+}
+.contact-title {
+  color:white;
+}
+.contact-paper{
+  font-size: larger;
+}
+.lead p{
+  color:white;
+}
+.contact-card {
+      max-width: 600px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+    .btn-whatsapp {
+      background-color: rgb(72, 139, 72);
+      color: white;
+      border: none;
+      transition: 0.3s;
+    }
+    /* .botton:hover{
+      background-color: #1EBE5D;
+    } */
+
+    .career-header {
+      background-color: #d4f4d2;
+      padding: 50px 0;
+      text-align: center;
+    }
+
+    .career-header h2 {
+      color: rgb(72, 139, 72);
+      font-weight: 700;
+    }
+
+    .career-header p {
+      color: #333;
+    }
+
+    .card-custom {
+      background-color:rgba(212, 224, 230,0.4);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+    }
+
+    .btn-green {
+      background-color: rgb(72, 139, 72);;
+      color: white;
+      border: none;
+      transition: 0.3s;
+    }
+
+    .btn-green:hover {
+      background-color: #24642a;
+    }
+
+    .positions-list .btn {
+      width: 100%;
+      text-align: left;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .positions-list i {
+      margin-right: 8px;
+    }
+
+    .apply-header {
+      background-color: #d4f4d2;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin-bottom: 20px;
+      color: rgb(72, 139, 72);
+      font-weight: 600;
+    }
+
+    .loc-card {
+        /* background-color:rgba(82, 170, 82, 0.5); */
+        border-radius: 12px;
+        padding: 10px 15px;
+        text-align:center;
+        /* box-shadow: 0 4px 12px rgba(0,0,0,0.1); */
+        transition: 0.3s;
+        text-decoration: none;
+    }
+    .loc-card:hover {
+        transform: translateY(-6px);
+         background-color:rgba(82, 170, 82, 0.5);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    .circ {
+        width: 50px;
+        height: 50px;
+        background: #e5f7e6;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px auto;
+    }
+  
+
+  .card-contact{
+    background-color:rgba(82, 170, 82, 0.5);
+        border-radius: 12px;
+        padding: 10px 15px;
+        text-align:center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        text-decoration: none;
+  }
+  /* footer */
+.footer {
+      background-image:url(./img/foot.jpg);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;  
+      border-radius: 20px; 
+      color: white;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: 0;
+      border-radius: 10px;
+    }
+    .footer h5{
+      font-size: 30px;
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: bold;
+      color:bisque;
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive section */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: -100%;
+    width: 30%;
+    height: 50vh;
+    background-color: rgb(67, 141, 67);
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    gap: 20px;
+    transition: left 0.4s ease;
+  }
+  
+  .navbar{
+    display:block;
+    position:static;
+    background: none;
+  }
+  
+
+  .nav-links.active {
+    left: 0;
+    
+  }
+
+  .hamburger {
+    display: flex;
+    padding: 15px 25px;
+    
+  }
+  
+  body{
+    background-image: URL(./img/contact.jpeg);
+    height:600px;
+    background-repeat:no-repeat; 
+    background-position: center;
+    background-size:cover; 
+}
+.img-fluid{
+   margin-bottom:100px;
+   width:300px;
+   height:300px;
+}
+/* .contact-card {
+      margin-bottom:-950px;
+} */
+}
+
+/* Hamburger animation when active */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}

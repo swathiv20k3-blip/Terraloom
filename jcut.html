@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J-Cut Bags</title>
+    <link rel="stylesheet" href="jcut.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="boxicons.min.css">
+  
+</head>
+<body>
+    <!-- Nav Bar -->
+    <header>
+    <nav class="navbar">
+      <div class="logo"><img src="./img/logo.png" height="40px"></img>Terro Loom</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="sustain.html">Sustainability</a></li>
+        <li><a href="abt.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  <br>
+    <section class="container py-5">
+    <div class="row">
+      <!-- Left -->
+      <div class="col-md-5 text-center">
+        <img id="mainImage" src="./img/j-cut-1.png" class="img-fluid product-img mb-3" alt="Paper Bag">
+        <div class="d-flex justify-content-center gap-2">
+            <img src="./img/j-cut-1.png" class="thumb-img" onclick="changeImage(this)">
+          <img src="./img/j-cut-2.png" class="thumb-img" onclick="changeImage(this)">
+          <img src="./img/j-cut-3.png" class="thumb-img" onclick="changeImage(this)">
+          
+        </div>
+      </div>
+      <br>
+
+      <!-- Right -->
+      <div class="col-md-7">
+        <h3 class="fw-bold">Minimalist J-Cut Paper Bags - Smart, Sleek & Sustainable</h3>
+        <p>Crafted with a clean die-cut handle and eco-friendly paper, our J-cut paper bags are the perfect minimalist packaging solution for retail, gifting, and takeaway needs.</p>
+        <p class="fs-4 text-success fw-bold mb-0">₹500</p>
+        <small class="text-muted">Inclusive of all taxes</small>
+
+        <h6 class="fw-bold mt-4">Key Features</h6>
+        <ul>
+          <li>J-Cut Handle Design - Sleek die-cut handle for a modern, handle-free look.</li>
+          <li>100% Eco-Friendly - Made from recyclable, biodegradable kraft paper.</li>
+          <li>Reinforced Grip Area - Strengthened handle zone for added durability.</li>
+          <li>Compact & Stylish - Minimalist silhouette ideal for contemporary brands.</li>
+          <li>Versatile Use - Great for apparel, gift shops, cafes, and takeaway packaging.</li>
+        </ul>
+
+        <!-- Qnty Buttons -->
+        <div class="d-flex align-items-center mb-3">
+          <button class="btn btn-outline-secondary" onclick="changeQty(-1)">-</button>
+          <input type="text" id="qty" value="1" class="form-control text-center mx-2" style="width:60px;">
+          <button class="btn btn-outline-secondary" onclick="changeQty(1)">+</button>
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex gap-2 mb-3">
+          <button class="btn btn-warning text-white fw-bold px-4" id="buyBtn">Buy Now</button>
+          <button class="btn btn-success fw-bold px-4"><a href="contact.html" style="text-decoration: none; color: white;">Customize</a></button>
+        </div>
+
+         <!-- popup -->
+       <div id="popupOverlay">
+        <div id="loginPopup">
+        <form id="whatsappForm">
+           <span class="close" id="closePopup"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m7.76 14.83-2.83 2.83 1.41 1.41 2.83-2.83 2.12-2.12.71-.71.71.71 1.41 1.42 3.54 3.53 1.41-1.41-3.53-3.54-1.42-1.41-.71-.71 5.66-5.66-1.41-1.41L12 10.59 6.34 4.93 4.93 6.34 10.59 12l-.71.71z"></path>
+</svg><i class='bx  bx-x'    ></i> </span>
+      <div class="mb-3">
+        <label class="form-label"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m19,2H5c-.55,0-1,.45-1,1v4h-2v2h2v2h-2v2h2v2h-2v2h2v4c0,.55.45,1,1,1h14c1.1,0,2-.9,2-2V4c0-1.1-.9-2-2-2Zm0,18H6V4h13v16Z"></path><path d="M12.5 7A2.5 2.5 0 1 0 12.5 12 2.5 2.5 0 1 0 12.5 7z"></path><path d="m17,16c0-1.66-1.34-3-3-3h-3c-1.66,0-3,1.34-3,3v1h9v-1Z"></path>
+</svg><i class='bx  bx-contact-book'    ></i> Your Name *</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M18.07 22h.35c.47-.02.9-.26 1.17-.64l2.14-3.09c.23-.33.32-.74.24-1.14s-.31-.74-.64-.97l-4.64-3.09a1.47 1.47 0 0 0-.83-.25c-.41 0-.81.16-1.1.48l-1.47 1.59c-.69-.43-1.61-1.07-2.36-1.82-.72-.72-1.37-1.64-1.82-2.36l1.59-1.47c.54-.5.64-1.32.23-1.93L7.84 2.67c-.22-.33-.57-.57-.97-.64a1.455 1.455 0 0 0-1.13.24L2.65 4.41c-.39.27-.62.7-.64 1.17-.03.69-.16 6.9 4.68 11.74 4.35 4.35 9.81 4.69 11.38 4.69ZM6.88 10.05c-.16.15-.21.39-.11.59.05.09 1.15 2.24 2.74 3.84 1.6 1.6 3.75 2.7 3.84 2.75.2.1.44.06.59-.11l1.99-2.15 3.86 2.57-1.7 2.46c-1.16 0-6.13-.24-9.99-4.1S4 7.06 4 5.91l2.46-1.7 2.57 3.86-2.15 1.99Z"></path>
+</svg><i class='bx  bx-phone'    ></i> Your Mobile *</label>
+        <input type="tel" class="form-control" id="mobile" placeholder="Enter your mobile number" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m20,4H4c-1.1,0-2,.9-2,2v12c0,1.1.9,2,2,2h16c1.1,0,2-.9,2-2V6c0-1.1-.9-2-2-2Zm-8.61,10.79c.18.14.4.21.61.21s.43-.07.61-.21l1.55-1.21,4.42,4.42H5.41l4.42-4.42,1.55,1.21Zm8.61-8.79v.51s-8,6.22-8,6.22L4,6.51v-.51h16Zm0,3.04v7.54s-4.24-4.24-4.24-4.24l4.24-3.3Zm-11.76,3.3l-4.24,4.24v-7.54l4.24,3.3Zm11.76,5.66h0s0,0,0,0h0Z"></path>
+</svg><i class='bx  bx-envelope-alt'    ></i> Email Address *</label>
+        <input type="email" class="form-control" id="email" placeholder="Enter your email address" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M8 11A1 1 0 1 0 8 13 1 1 0 1 0 8 11z"></path><path d="M12 11A1 1 0 1 0 12 13 1 1 0 1 0 12 11z"></path><path d="M16 11A1 1 0 1 0 16 13 1 1 0 1 0 16 11z"></path><path d="m12,2C6.49,2,2,6.49,2,12c0,2.12.68,4.19,1.93,5.9l-1.75,2.53c-.21.31-.24.7-.06,1.03.17.33.51.54.89.54h9c5.51,0,10-4.49,10-10S17.51,2,12,2Zm0,18h-7.09l1.09-1.57c.26-.37.23-.88-.06-1.22-1.25-1.45-1.93-3.3-1.93-5.21,0-4.41,3.59-8,8-8s8,3.59,8,8-3.59,8-8,8Z"></path>
+</svg><i class='bx  bx-message-circle-dots'    ></i> Additional Message *</label>
+        <textarea class="form-control" id="message" rows="3" placeholder="Any specific requirements, delivery timeline, or questions..." required></textarea>
+      </div>
+
+      <button type="submit" id="closePopup" class="btn btn-whatsapp w-100 py-2 fw-bold" style="background-color:rgb(98, 180, 98);">
+        Send message via WhatsApp
+      </button>
+    </form>
+    </div>
+    </div>
+
+        <div>
+          <p><strong>Free Delivery:</strong> On orders above ₹2000</p>
+          <p><strong>Water Resistant:</strong> Up to 15 min</p>
+          <p><strong>7-Day Return:</strong> Easy replacement</p>
+          <span class="badge bg-success">In Stock</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!-- Info Cards  -->
+  <section class="container pb-5">
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm" style="background-color: rgb(159, 209, 159);">
+          <h6 class="fw-bold"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M12 2C9.24 2 7 4.24 7 7v1H4c-.55 0-1 .45-1 1v11c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V9c0-.55-.45-1-1-1h-3V7c0-2.76-2.24-5-5-5M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v1H9zm10 3v10H5V10z"></path>
+</svg><i class='bx  bx-shopping-bag'></i> Product Details</h6>
+          <p><strong>Brand:</strong> TerraLoom</p>
+          <p><strong>Model:</strong> Twisted Rope Handle Bag</p>
+          <p><strong>Weight:</strong> 100g</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm" style="background-color: rgb(159, 209, 159);">
+          <h6 class="fw-bold"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m19.1,7.8c-.38-.5-.97-.8-1.6-.8h-2.5v-1c0-1.1-.9-2-2-2H4c-1.1,0-2,.9-2,2v10c0,1.1.9,2,2,2,0,1.65,1.35,3,3,3s3-1.35,3-3h4c0,1.65,1.35,3,3,3s3-1.35,3-3c1.1,0,2-.9,2-2v-3.67c0-.43-.14-.86-.4-1.2l-2.5-3.33Zm-1.6,1.2l1.5,2h-4v-2h2.5Zm-10.5,10c-.55,0-1-.45-1-1,0-.17.05-.35.13-.5.37-.63,1.36-.63,1.73,0,0,0,0,0,0,0,.09.15.13.32.13.49,0,.55-.45,1-1,1Zm2.23-3s-.05-.05-.08-.07c-.06-.06-.12-.11-.17-.16-.12-.11-.25-.21-.38-.29-.07-.05-.14-.09-.22-.13-.15-.08-.3-.14-.45-.19-.07-.02-.14-.05-.21-.07-.23-.06-.47-.09-.72-.09s-.49.04-.72.09c-.07.02-.14.05-.21.07-.16.05-.31.11-.45.19-.07.04-.15.08-.22.13-.13.09-.26.18-.38.29-.06.05-.12.1-.18.16-.02.03-.05.04-.08.07h-.77V6h9s0,2,0,2v8h-3.77Zm7.77,3c-.55,0-1-.45-1-1,0-.17.05-.35.13-.5.37-.63,1.36-.63,1.73,0,0,0,0,0,0,0,.09.15.13.32.13.49,0,.55-.45,1-1,1Zm3-3h-.77s-.05-.05-.08-.07c-.06-.06-.12-.11-.17-.16-.12-.11-.25-.21-.38-.29-.07-.05-.14-.09-.22-.13-.15-.08-.3-.14-.45-.19-.07-.02-.14-.05-.21-.07-.23-.06-.47-.09-.72-.09s-.47.04-.7.09c-.06.01-.12.03-.18.05-.18.06-.36.13-.52.22-.04.02-.08.04-.12.06-.17.1-.33.21-.48.35v-2.76h5v3Z"></path>
+</svg><i class='bx  bx-truck'></i> Shipping & Returns</h6>
+          <p>Free Shipping on orders above ₹2000</p>
+          <p>Easy 7-day return policy</p>
+          <p>Express delivery within 5 days</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm" style="background-color: rgb(159, 209, 159);">
+          <h6 class="fw-bold"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m12,2C6.49,2,2,6.49,2,12v5c0,.55.45,1,1,1h3c.55,0,1-.45,1-1v-5c0-.55-.45-1-1-1h-1.93c.49-3.94,3.86-7,7.93-7s7.44,3.06,7.93,7h-1.93c-.55,0-1,.45-1,1v5c0,.55.45,1,1,1h2v1c0,.55-.45,1-1,1h-4c0-.55-.45-1-1-1h-4c-.55,0-1,.45-1,1v1c0,.55.45,1,1,1h9c1.65,0,3-1.35,3-3v-7c0-5.51-4.49-10-10-10Z"></path>
+</svg><i class='bx  bx-headphone-mic'></i> Customer Service</h6>
+          <p>24/7 live chat & phone support</p>
+          <p>Expert advice from product specialists available</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+    <footer class="footer mt-5">
+    <div class="container">
+      <div class="row">
+        
+        <!-- Google Map -->
+        <div class="col-md-4 mb-4">
+          <h5>Our Location</h5>
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15724.581464488834!2d78.03409189999998!3d9.83815600000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00d191797272a9%3A0x3763ade1de852444!2sKappalur%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1762185181900!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade";
+            allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-md-4 mb-4">
+          <h5>Contact Us</h5>
+          <p>
+            <strong><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m11.42,21.81c.17.12.38.19.58.19s.41-.06.58-.19c.3-.22,7.45-5.37,7.42-11.82,0-4.41-3.59-8-8-8s-8,3.59-8,8c-.03,6.45,7.12,11.6,7.42,11.82Zm.58-17.81c3.31,0,6,2.69,6,6h0c.02,4.44-4.39,8.43-6,9.74-1.61-1.31-6.02-5.29-6-9.74,0-3.31,2.69-6,6-6Z"></path>
+</svg><i class='bx  bx-location-blank'    ></i> Address:</strong> 123 Main Street, City, Country<br>
+            <strong><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="M18.07 22h.35c.47-.02.9-.26 1.17-.64l2.14-3.09c.23-.33.32-.74.24-1.14s-.31-.74-.64-.97l-4.64-3.09a1.47 1.47 0 0 0-.83-.25c-.41 0-.81.16-1.1.48l-1.47 1.59c-.69-.43-1.61-1.07-2.36-1.82-.72-.72-1.37-1.64-1.82-2.36l1.59-1.47c.54-.5.64-1.32.23-1.93L7.84 2.67c-.22-.33-.57-.57-.97-.64a1.455 1.455 0 0 0-1.13.24L2.65 4.41c-.39.27-.62.7-.64 1.17-.03.69-.16 6.9 4.68 11.74 4.35 4.35 9.81 4.69 11.38 4.69ZM6.88 10.05c-.16.15-.21.39-.11.59.05.09 1.15 2.24 2.74 3.84 1.6 1.6 3.75 2.7 3.84 2.75.2.1.44.06.59-.11l1.99-2.15 3.86 2.57-1.7 2.46c-1.16 0-6.13-.24-9.99-4.1S4 7.06 4 5.91l2.46-1.7 2.57 3.86-2.15 1.99Z"></path>
+</svg><i class='bx  bx-phone'    ></i> Phone:</strong> +91 7760407920<br>
+            <strong><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+fill="currentColor" viewBox="0 0 24 24" >
+<!--Boxicons v3.0.3 https://boxicons.com | License  https://docs.boxicons.com/free-->
+<path d="m20,4H4c-1.1,0-2,.9-2,2v12c0,1.1.9,2,2,2h16c1.1,0,2-.9,2-2V6c0-1.1-.9-2-2-2Zm-8.61,10.79c.18.14.4.21.61.21s.43-.07.61-.21l1.55-1.21,4.42,4.42H5.41l4.42-4.42,1.55,1.21Zm8.61-8.79v.51s-8,6.22-8,6.22L4,6.51v-.51h16Zm0,3.04v7.54s-4.24-4.24-4.24-4.24l4.24-3.3Zm-11.76,3.3l-4.24,4.24v-7.54l4.24,3.3Zm11.76,5.66h0s0,0,0,0h0Z"></path>
+</svg><i class='bx  bx-envelope-alt'    ></i> Email:</strong> info@terraloom.com
+          </p>
+        </div>
+
+        <!-- Links -->
+        <div class="col-md-4 mb-4">
+          <h5>Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Products</a></li>
+            <li><a href="sustain.html">Sustainability</a></li>
+            <li><a href="abt.html">About Us</a></li> 
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Line -->
+      <div class="text-center pt-3 border-top ">
+        <p class="mb-0">&copy; copy rights @ VIP solutions-2025</p>
+      </div>
+    </div>
+  </footer>
+
+    <script src='script.js'></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>   
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/boxicons@2.1.3/dist/boxicons.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,412 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+body{
+    background-image: URL(./img/abt.jpg);
+    height:520px;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover; 
+}
+header {
+  width: 100%;
+  background-color:rgb(85, 124, 85);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  z-index:1000;
+  
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+  padding:10px 25px;
+  font-size: 1.1rem;
+  /* text-align: center; */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: bisque;
+}
+
+/* Hamburger menu styles */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+div h2{
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    position: relative;
+    top: 10px;
+    color:rgb(72, 139, 72);
+}
+.para{
+    font-size: 18px;
+    text-align: center; 
+}
+.par{
+    font-size: 18px;
+    text-align: center;
+}
+
+
+.head h3{
+    font-size: 20px;
+    text-align: center;
+    word-spacing: 15px;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+    color:rgb(62, 233, 219);
+    text-transform: uppercase;
+    
+    margin-top: 50px;
+   
+}
+.head h6{
+    font-size: 60px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow:5px 5px 2px black;
+    color:white;
+    text-align: center;
+    word-spacing: 15px;
+    
+}
+.head h4{
+    font-size: 25px;
+    text-align: center;
+    word-spacing: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(207, 226, 98);
+     text-shadow:3px 3px 1px black;
+    /* text-align: center; */ 
+
+}
+
+
+div button {
+    border-radius: 30px;
+    color:black;
+    /* border-color:none; */
+    background-color: rgb(153, 190, 153);
+    padding:10px 20px;
+    font-size: large;
+    text-align: center;
+    
+    font-weight: bold;
+}
+button:hover{
+    background-color: rgb(102, 173, 102);
+}
+
+
+
+.benefits{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.icon {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background-color:rgb(249, 255, 249);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 26px;
+      color: #1cb35d;
+}  
+/* 
+    .bag-img {
+        width: 300px;
+        display: block;
+        margin: auto;
+        filter: drop-shadow(0px 0px 12px rgba(0, 255, 0, 0.3));
+    } */
+.proo {
+  width: 300px;
+  height: 400px;
+  display: block;
+  
+  background-size:cover ;
+  border-radius: 5%;
+  filter: drop-shadow(0px 0px 12px rgba(108, 211, 108, 0.3));
+  animation: vid 9s infinite;
+}
+@keyframes vid {
+  0%  {background-image:url(./img/j-cut-1.png);}
+  33%  {background-image: url(./img/bags\ d-cut-2.png) ;}
+  60%  {background-image: url(./img/tray-mat-5.png) ;}
+  80% {background-image: url(./img/wrapper-1.png);}
+  100% {background-image: url(./img/tamper-proof-3.png);}
+}
+
+table,th,td{
+   
+    /* border:2px solid black ; */
+    width:900px;
+    height:40px;
+    border-collapse: collapse;
+    border-spacing:15px;
+    border-bottom: 1px solid;
+    box-shadow: 5px 5px 15px rgba(143, 175, 143,0.3);
+    text-align: left;
+    padding:10px;
+   
+}
+
+.heade{
+    font-size: 28px;
+    padding:20px;
+    color:black;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    word-spacing: 6px;
+    /* background-color: #1cb35d; */
+    
+}
+.data {
+    font-size: 20;
+    font-family: 'Times New Roman', Times, serif;
+}
+tr:nth-child(even){
+    background-color:rgba(90, 165, 90, 0.5) ;
+}
+th{
+    color:white;
+}
+
+
+.box {
+        background-color:rgba(91, 228, 91, 0.4);       
+        border-radius: 12px;
+        padding: 40px 20px;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .box:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .num {
+        font-size: 40px;
+        font-weight: 700;
+        color: rgb(17, 87, 44);            
+    }
+    /* .bg{
+      background-image: URL(./img/sus.jpeg);
+      height:900px;
+      background-repeat:no-repeat;
+      background-position:center;
+      background-size:cover; 
+
+    } */
+
+    .eco-card {
+        background-color:rgba(168, 216, 73,0.5);
+        border-radius: 12px;
+        padding: 40px 25px;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+    .eco-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    .circle {
+        width: 70px;
+        height: 70px;
+        background: #e5f7e6;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px auto;
+    }
+    .circle img {
+        width: 35px;
+    }
+    .eco-title {
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    .card{
+  position: relative;
+  left:35px;
+}
+.card-body{
+  background-color: rgb(159, 209, 159);
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  margin: 4px 2px;
+  cursor: pointer;
+  -webkit-transition-duration: 0.4s; /* Safari */
+  transition-duration: 0.4s;
+}
+.card:hover {
+  /* transform: scale(1.1); */
+  transition: 1s;
+  box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
+.botton{
+    background-color: rgb(21, 54, 21);
+    border-radius: 4rem;
+    padding:10px;
+}
+.vm {
+        background-color:rgba(168, 216, 73,0.5);
+        border-radius: 12px;
+        padding: 40px 25px;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+    .vm:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    /* footer */
+.footer {
+      background-image:url(./img/foot.jpg);
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;  
+      border-radius: 20px; 
+      color: white;
+      padding: 40px 0;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+    iframe {
+      width: 100%;
+      height: 200px;
+      border: 0;
+      border-radius: 10px;
+    }
+    .footer h5{
+      font-size: 30px;
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: bold;
+      color:bisque;
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive section */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: -100%;
+    width: 30%;
+    height: 50vh;
+    background-color: rgb(67, 141, 67);
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    gap: 20px;
+    transition: left 0.4s ease;
+  }
+  
+  .navbar{
+    display:block;
+    position:static;
+    background: none;
+  }
+  
+
+  .nav-links.active {
+    left: 0;
+    
+  }
+
+  .hamburger {
+    display: flex;
+    padding: 15px 25px;
+    
+  }
+  
+  body{
+    background-image: URL(./img/abt.jpg);
+    height:600px;
+    background-repeat:no-repeat; 
+    background-position: center;
+    background-size:cover; 
+}
+}
+
+/* Hamburger animation when active */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
